@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Caffe Prince</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+<link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+<link rel="stylesheet" href="../css/undangan.css">
+</head>
+<body>
+
+  <div id="progress"></div>
+
+  <div class="opening" id="opening">
+  <h2>You’re Invited</h2>
+  <button onclick="openInvite()">Open Invitation</button>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="overlay"></div>
+
+  <div class="hero-center">
+    <i class='bx bxs-crown crown'></i>
+    <p>YOU’RE INVITED TO</p>
+    <h1>SOFT OPENING</h1>
+    <h2>Cafe Prince</h2>
+
+    <div class="decor-line"></div>
+
+    <span>
+      Join us for a special day filled with <br>
+      good coffee, great vibes, and memorable moments.
+    </span>
+  </div>
+
+  <div class="hero-date">
+    <h1>7</h1>
+    <p>AUGUSTUS</p>
+    <span>2026</span>
+    <small>FRIDAY</small>
+  </div>
+</section>
+
+<!-- INFO FLOAT -->
+<div class="info">
+  <div class="info-box">
+    <i class='bx bx-calendar'></i>
+    <div>
+      <h4>DATE</h4>
+      <p>7 Augustus 2026</p>
+    </div>
+  </div>
+
+  <div class="info-box">
+    <i class='bx bx-map'></i>
+    <div>
+      <h4>LOCATION</h4>
+      <p>Caffe Prince</p>
+      <small>Jl. Nayye No.19, Bandung</small>
+    </div>
+  </div>
+
+  <div class="info-box">
+    <i class='bx bx-time'></i>
+    <div>
+      <h4>TIME</h4>
+      <p>16.00 – 21.00</p>
+    </div>
+  </div>
+</div>
+
+<section class="content">
+
+  <!-- SCHEDULE -->
+  <div class="schedule">
+    <p class="mini-title">RANGKAIAN ACARA</p>
+    <h3>EVENT SCHEDULE</h3>
+
+    <div class="timeline">
+      <div class="line"></div>
+
+      <div class="item">
+        <i class='bx bx-door-open'></i>
+        <span>16.00</span> Open Gate
+      </div>
+
+      <div class="item">
+        <i class='bx bx-microphone'></i>
+        <span>16.30</span> Opening Speech
+      </div>
+
+      <div class="item">
+        <i class='bx bx-music'></i>
+        <span>17.00</span> Testing Food & Drink
+      </div>
+
+      <div class="item">
+        <i class='bx bx-coffee'></i>
+        <span>18.30</span> Break
+      </div>
+
+      <div class="item active">
+        <i class='bx bx-star'></i>
+        <span>19.00</span> Special Performance by TREASURE
+      </div>
+
+      <div class="item">
+        <i class='bx bx-flag'></i>
+        <span>20.00</span> Closing
+      </div>
+    </div>
+  </div>
+
+  <i class='bx bx-coffee floating-icon'></i>
+
+  <!-- GUEST -->
+  <div class="guest">
+    <p class="mini-title">SPECIAL PERFORMANCE</p>
+    <h3>GUEST STAR</h3>
+
+    <img src="../icons/trejow.jpg">
+    <h4>TREASURE</h4>
+    <p>The amazing performance bye TREASURE that you don’t want to miss!</p>
+  </div>
+</section>
+
+<!-- REGISTER -->
+<section class="register">
+  <h3>RESERVE YOUR SEAT</h3>
+  <span>Limited seats available. Register now!</span>
+
+  <form>
+    <input type="text" placeholder="Full Name">
+    <input type="email" placeholder="Email Address">
+    <input type="number" placeholder="Guests">
+    <button type="button" onclick="kirimWA()">REGISTER NOW</button>
+  </form>
+</section>
+
+<div class="decor-bottom"></div>
+
+<!-- MUSIC (minimal biar ga ganggu desain) -->
+<div class="music-player">
+  <button id="playBtn">
+    <i class='bx bx-play'></i>
+  </button>
+</div>
+
+<audio id="music">
+  <source src="../icons/yamai.mp3" type="audio/mp3">
+</audio>
+
+<script src="../pages/undangan.js"></script>
+
+</body>
+</html>
